@@ -20,5 +20,10 @@
 ### 3. Если **боишься запускать скрипт** (ручная установка)
 1. Скачай **`BobilockPack-vX.Y.Z.zip`** и достань из него `pak01_dir.vpk`.
 2. Положи `pak01_dir.vpk` в папку `Deadlock\game\citadel\addons\` *(если там уже есть другие `pakXX_dir.vpk`, переименуй файл в следующий свободный номер по порядку, например `pak03_dir.vpk`)*.
-3. Открой `Deadlock\game\citadel\gameinfo.gi` в Блокноте, найди блок `SearchPaths` и добавь строку `Game citadel/addons` выше строки `Game_UILanguage citadel_*LANGUAGE*`.
+3. Открой `Deadlock\game\citadel\gameinfo.gi` в Блокноте, найди блок `SearchPaths` и добавь **три строки** выше `Game_UILanguage citadel_*LANGUAGE*`:
+```text
+			Game				citadel/addons
+			Mod					citadel
+			Write				citadel
+```
 4. Сохрани файл в кодировке **UTF-8 (без BOM)** и запускай игру.
